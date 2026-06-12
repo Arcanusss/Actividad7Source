@@ -16,7 +16,8 @@ public class Actividad7Application {
 		System.out.println("El nuevo profesor se llama " + objProfesor.getNombre());
 
 
-
+		es.dsw.models.Alumno objAlumno = new es.dsw.models.Alumno ("Pepita", "Sánchez", "Martín", "44332234L");
+		System.out.println("El nuevo alumno se llama " + objAlumno.getNombre());
 
 		
 	}
